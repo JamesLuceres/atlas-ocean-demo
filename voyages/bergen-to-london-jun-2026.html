@@ -27,7 +27,13 @@
         </div>
         <a href="../why-atlas" class="nav-link">Why Atlas</a>
       </nav>
-      <a href="../book" class="btn btn-sm">Book a Voyage</a>
+      <div class="header-actions">
+        <form class="header-search" action="../search" method="get" role="search">
+          <input type="search" name="q" placeholder="Search voyages, ports…" aria-label="Search the site">
+          <button type="submit" aria-label="Search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+        </form>
+        <a href="../book" class="btn btn-sm">Book a Voyage</a>
+      </div>
     </div>
   </header>
 
@@ -64,75 +70,75 @@
         <p class="kicker-gold">Day-by-day</p>
         <h2>Itinerary</h2>
         <ol class="days">
-          <li class="day">
+          <li class="day" id="stop-1">
             <div class="day-head"><span class="day-num">Day 1</span><span class="day-date">Thu, Jun 4</span></div>
             <h3>Bergen, Norway</h3>
             <p class="day-time">Departs 6:00 PM</p>
             <p class="desc">Brightly painted wooden buildings against ice-capped mountains. Ride the funicular to Mount Fløyen, wander the UNESCO-listed Bryggen wharf, and discover Bergen's celebrated foodie culture as a UNESCO City of Gastronomy.</p>
           </li>
-          <li class="day">
+          <li class="day" id="stop-2">
             <div class="day-head"><span class="day-num">Day 2</span><span class="day-date">Fri, Jun 5</span></div>
             <h3>Sognefjord Scenic Navigation</h3>
             <p class="desc">Sail Norway's longest, deepest fjord. Towering cliffs, cascading waterfalls, and snow-dusted peaks line the winding passage in a cinematic journey through the heart of fjordland.</p>
           </li>
-          <li class="day">
+          <li class="day" id="stop-3">
             <div class="day-head"><span class="day-num">Day 2</span><span class="day-date">Fri, Jun 5</span></div>
             <h3>Vik (Sognefjord), Norway</h3>
             <p class="day-time">Arrives 8:00 AM · Departs 7:00 PM</p>
             <p class="desc">Step back in time at the medieval Hopperstad Stave Church, hike lush valleys, kayak glassy waters, and savor local Gamalost cheese in this hidden Nordic gem.</p>
           </li>
-          <li class="day">
+          <li class="day" id="stop-4">
             <div class="day-head"><span class="day-num">Day 3</span><span class="day-date">Sat, Jun 6</span></div>
             <h3>Olden, Norway</h3>
             <p class="day-time">Arrives 10:00 AM · Departs 8:00 PM</p>
             <p class="desc">A quaint village set between steep mountains and roaring waterfalls. Visit the Briksdal Glacier or paddle the magnificent green water of the Nordfjord, ringed by mountains and glaciers.</p>
           </li>
-          <li class="day">
+          <li class="day" id="stop-5">
             <div class="day-head"><span class="day-num">Day 4</span><span class="day-date">Sun, Jun 7</span></div>
             <h3>Ålesund, Norway</h3>
             <p class="day-time">Arrives 9:00 AM · Departs 11:00 PM</p>
             <p class="desc">Spread across three islands and ringed by mountains, Ålesund is a romantic Art Nouveau city. Take in the view from Mount Aksla or venture to Trollstigen Road for dramatic vistas.</p>
           </li>
-          <li class="day">
+          <li class="day" id="stop-6">
             <div class="day-head"><span class="day-num">Day 5</span><span class="day-date">Mon, Jun 8</span></div>
             <h3>At Sea</h3>
             <p class="desc">A leisurely day on board. Pamper yourself at the spa, mingle on deck, and trade stories with fellow explorers.</p>
           </li>
-          <li class="day">
+          <li class="day" id="stop-7">
             <div class="day-head"><span class="day-num">Day 6</span><span class="day-date">Tue, Jun 9</span></div>
             <h3>Reine (Lofoten Islands), Norway</h3>
             <p class="day-time">Arrives 8:00 AM</p>
             <p class="desc">Beneath majestic Lofoten peaks, with 24 hours of Arctic daylight. Hike Reinebringen for a sweeping view, or kayak past bird sanctuaries and wild shores.</p>
           </li>
-          <li class="day">
+          <li class="day" id="stop-8">
             <div class="day-head"><span class="day-num">Day 7</span><span class="day-date">Wed, Jun 10</span></div>
             <h3>Reine (Lofoten Islands), Norway</h3>
             <p class="day-time">Departs 1:00 PM</p>
             <p class="desc">A second day in Reine to explore deeper — by bike, on foot, or by sea.</p>
           </li>
-          <li class="day">
+          <li class="day" id="stop-9">
             <div class="day-head"><span class="day-num">Day 8</span><span class="day-date">Thu, Jun 11</span></div>
             <h3>At Sea</h3>
             <p class="desc">Another day to relax, recharge, and enjoy life on board.</p>
           </li>
-          <li class="day">
+          <li class="day" id="stop-10">
             <div class="day-head"><span class="day-num">Day 9</span><span class="day-date">Fri, Jun 12</span></div>
             <h3>Rosendal, Norway</h3>
             <p class="day-time">Arrives 11:00 AM · Departs 6:00 PM</p>
             <p class="desc">A picturesque village on Hardangerfjord, the queen of fjords. Visit Baroniet Rosendal — Norway's only baronial manor — and its renaissance rose garden.</p>
           </li>
-          <li class="day">
+          <li class="day" id="stop-11">
             <div class="day-head"><span class="day-num">Day 10</span><span class="day-date">Sat, Jun 13</span></div>
             <h3>At Sea</h3>
             <p class="desc">A final day at sea before reaching the British Isles.</p>
           </li>
-          <li class="day">
+          <li class="day" id="stop-12">
             <div class="day-head"><span class="day-num">Day 11</span><span class="day-date">Sun, Jun 14</span></div>
             <h3>London (Tower Bridge), England</h3>
             <p class="day-time">Arrives 1:30 PM</p>
             <p class="desc">Sail the Thames past Greenwich and the Maritime Museum, docking near Tower Bridge with the HMS Belfast in view.</p>
           </li>
-          <li class="day">
+          <li class="day" id="stop-13">
             <div class="day-head"><span class="day-num">Day 12</span><span class="day-date">Mon, Jun 15</span></div>
             <h3>London (Tower Bridge), England</h3>
             <p class="desc">A final morning to explore Big Ben, Westminster, the British Library, or the calm of Hyde Park before disembarking.</p>

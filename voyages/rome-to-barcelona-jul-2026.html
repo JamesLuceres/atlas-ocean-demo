@@ -27,7 +27,13 @@
         </div>
         <a href="../why-atlas" class="nav-link">Why Atlas</a>
       </nav>
-      <a href="../book" class="btn btn-sm">Book a Voyage</a>
+      <div class="header-actions">
+        <form class="header-search" action="../search" method="get" role="search">
+          <input type="search" name="q" placeholder="Search voyages, ports…" aria-label="Search the site">
+          <button type="submit" aria-label="Search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+        </form>
+        <a href="../book" class="btn btn-sm">Book a Voyage</a>
+      </div>
     </div>
   </header>
 
@@ -64,67 +70,67 @@
         <p class="kicker-gold">Day-by-day</p>
         <h2>Itinerary</h2>
         <ol class="days">
-          <li class="day">
+          <li class="day" id="stop-1">
             <div class="day-head"><span class="day-num">Day 1</span><span class="day-date">Thu, Jul 30</span></div>
             <h3>Civitavecchia (Rome), Italy</h3>
             <p class="day-time">Departs 7:00 PM</p>
             <p class="desc">The gateway to the Eternal City. Discover Rome's coliseum, catacombs, and rooftop bars, or escape to Tarquinia's UNESCO-listed Etruscan Necropolis.</p>
           </li>
-          <li class="day">
+          <li class="day" id="stop-2">
             <div class="day-head"><span class="day-num">Day 2</span><span class="day-date">Fri, Jul 31</span></div>
             <h3>Livorno (Florence/Pisa), Italy</h3>
             <p class="day-time">Arrives 8:00 AM · Departs 10:00 PM</p>
             <p class="desc">From the Leaning Tower of Pisa to the canals of La Venezia Nuova. Florence, Lucca, and Tuscany are all within easy reach.</p>
           </li>
-          <li class="day">
+          <li class="day" id="stop-3">
             <div class="day-head"><span class="day-num">Day 3</span><span class="day-date">Sat, Aug 1</span></div>
             <h3>Portofino, Italy</h3>
             <p class="day-time">Arrives 8:00 AM · Departs 10:30 PM</p>
             <p class="desc">Stroll the Piazza Martiri Dell'Olivetta, savor pesto and gelato along the harbor, and discover the hidden coves of San Fruttuoso.</p>
           </li>
-          <li class="day">
+          <li class="day" id="stop-4">
             <div class="day-head"><span class="day-num">Day 4</span><span class="day-date">Sun, Aug 2</span></div>
             <h3>Nice, France</h3>
             <p class="day-time">Arrives 8:00 AM · Departs 11:00 PM</p>
             <p class="desc">Walk the Promenade des Anglais, wander the colorful old port of Vieux Nice, or stretch out on the iconic blue lounges of the Côte d'Azur.</p>
           </li>
-          <li class="day">
+          <li class="day" id="stop-5">
             <div class="day-head"><span class="day-num">Day 5</span><span class="day-date">Mon, Aug 3</span></div>
             <h3>Saint-Tropez, France</h3>
             <p class="day-time">Arrives 8:00 AM · Departs 11:00 PM</p>
             <p class="desc">Explore the hexagonal Citadelle and its maritime museum, then visit La Musée de l'Annonciade for paintings by Derain and Signac.</p>
           </li>
-          <li class="day">
+          <li class="day" id="stop-6">
             <div class="day-head"><span class="day-num">Day 6</span><span class="day-date">Tue, Aug 4</span></div>
             <h3>Sanary-Sur-Mer (Bandol), France</h3>
             <p class="day-time">Arrives 8:00 AM · Departs 9:00 PM</p>
             <p class="desc">A charming fishing harbor in the Bandol wine region, with traditional pointus boats and the underwater trail of Portissol beach.</p>
           </li>
-          <li class="day">
+          <li class="day" id="stop-7">
             <div class="day-head"><span class="day-num">Day 7</span><span class="day-date">Wed, Aug 5</span></div>
             <h3>Port-Vendres, France</h3>
             <p class="day-time">Arrives 8:00 AM · Departs 6:00 PM</p>
             <p class="desc">A kaleidoscopic port on the Côte Vermeille. Visit Fort Fanal, or the fairytale medieval city of Carcassonne.</p>
           </li>
-          <li class="day">
+          <li class="day" id="stop-8">
             <div class="day-head"><span class="day-num">Day 8</span><span class="day-date">Thu, Aug 6</span></div>
             <h3>Mahón (Menorca), Spain</h3>
             <p class="day-time">Arrives 9:00 AM · Departs 7:30 PM</p>
             <p class="desc">Georgian houses ring a sheltered harbor in the birthplace of mayonnaise. Sample fresh seafood, local gin, and artisan Avarcas footwear.</p>
           </li>
-          <li class="day">
+          <li class="day" id="stop-9">
             <div class="day-head"><span class="day-num">Day 9</span><span class="day-date">Fri, Aug 7</span></div>
             <h3>Ibiza, Spain</h3>
             <p class="day-time">Arrives 9:00 AM</p>
             <p class="desc">Wander the UNESCO-listed ramparts of Dalt Vila and bask on Ses Figueretes or Playa D'en Bossa.</p>
           </li>
-          <li class="day">
+          <li class="day" id="stop-10">
             <div class="day-head"><span class="day-num">Day 10</span><span class="day-date">Sat, Aug 8</span></div>
             <h3>Ibiza, Spain</h3>
             <p class="day-time">Departs 6:00 PM</p>
             <p class="desc">A second day to discover quiet S'Espalmador or linger in Ibiza Town for a sunset on the ramparts.</p>
           </li>
-          <li class="day">
+          <li class="day" id="stop-11">
             <div class="day-head"><span class="day-num">Day 11</span><span class="day-date">Sun, Aug 9</span></div>
             <h3>Barcelona, Spain</h3>
             <p class="day-time">Arrives 8:00 AM</p>

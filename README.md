@@ -13,8 +13,24 @@ Live: https://jamesluceres.github.io/atlas-ocean-demo/
 | `/book` | Booking form (accepts `?voyage=<slug>` to preselect a voyage) |
 | `/voyages/bergen-to-london-jun-2026` | Voyage detail |
 | `/voyages/rome-to-barcelona-jul-2026` | Voyage detail |
+| `/search?q=<words>` | Site search results |
 
 The booking form only shows an on-page confirmation. It sends nothing anywhere.
+
+## Search
+
+Every page has a search box in the header (`role="search"`, field name `q`). The search page has its own larger box instead. Submitting opens `/search?q=...`, which fetches the site's pages in the browser and matches each section and each itinerary stop. Results link straight to that spot, for example `voyages/bergen-to-london-jun-2026#stop-7`. Accents are ignored, so "alesund" finds Ålesund. When you add a page, add it to the `PAGES` list in `js/search.js`.
+
+## Co-browse test checklist
+
+| Test | Where to try it |
+| --- | --- |
+| Scroll to a section | Any section or itinerary stop, such as the Reine stop on Bergen to London |
+| Open another page | Header menu, voyage cards, footer links |
+| Search the site | Header search box, or the box on `/search` |
+| Fill a form | `/book` (name, email, phone, voyage, guests, contact, notes) |
+| Confirm before submit | "Request Reservation" on `/book` |
+| Stop page control | Any page, using the widget's own notice |
 
 ## Chat widget
 
