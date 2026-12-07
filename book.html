@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Book a Voyage — Atlas Ocean Voyages</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600;700&display=swap">
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="./" class="brand" aria-label="Atlas Ocean Voyages home">
+        <svg class="brand-mark" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 14 L32 54 L56 14"/><path d="M20 14 L32 36 L44 14"/></svg>
+        <span class="brand-text"><span class="brand-name">ATLAS</span><span class="brand-sub">OCEAN VOYAGES</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Main">
+        <div class="nav-item">
+          <button type="button" class="nav-link" aria-haspopup="true">Voyages <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+          <div class="menu">
+            <a href="voyages/bergen-to-london-jun-2026">Bergen → London</a>
+            <a href="voyages/rome-to-barcelona-jul-2026">Rome → Barcelona</a>
+          </div>
+        </div>
+        <a href="why-atlas" class="nav-link">Why Atlas</a>
+      </nav>
+      <a href="book" class="btn btn-sm">Book a Voyage</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="book-hero" class="page-hero">
+      <img class="cover" src="assets/why-atlas-hero.jpg" alt="Atlas yacht at anchor">
+      <div class="shade"></div>
+      <div class="container">
+        <div class="page-kicker">Reserve Your Suite</div>
+        <h1>Book a Voyage</h1>
+        <p class="page-sub">Begin your journey with a single conversation. Our voyage specialists tailor every detail before you ever step aboard.</p>
+      </div>
+    </section>
+
+    <section id="how-it-works" class="how">
+      <div>
+        <p class="kicker-gold">How It Works</p>
+        <h2>A considered reservation, never a transaction.</h2>
+        <p>Submit the form below and a dedicated voyage specialist will be in touch within one business day to confirm availability, walk through suite options, and craft a pre-voyage itinerary suited to you.</p>
+        <p>All voyages are all-inclusive — premium spirits, gourmet dining, gratuities, expedition gear, Wi-Fi and curated shore experiences are part of every fare.</p>
+      </div>
+    </section>
+
+    <section id="reservation-form" class="form-section">
+      <div class="form-wrap">
+        <header>
+          <p class="kicker-gold">Reservation Request</p>
+          <h2>Begin your booking</h2>
+        </header>
+
+        <form id="booking-form" class="form" novalidate>
+          <div class="field">
+            <label for="first-name">First name</label>
+            <input id="first-name" name="firstName" type="text" autocomplete="given-name" required>
+          </div>
+          <div class="field">
+            <label for="last-name">Last name</label>
+            <input id="last-name" name="lastName" type="text" autocomplete="family-name" required>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="phone">Phone</label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel">
+          </div>
+          <div class="field">
+            <label for="voyage">Voyage</label>
+            <select id="voyage" name="voyage" required>
+              <option value="">Select a voyage</option>
+              <option value="bergen-to-london-jun-2026">Bergen → London · Jun 4, 2026 · 11 nights</option>
+              <option value="rome-to-barcelona-jul-2026">Rome → Barcelona · Jul 30, 2026 · 10 nights</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="guests">Guests</label>
+            <select id="guests" name="guests" required>
+              <option value="1">1 guest</option>
+              <option value="2" selected>2 guests</option>
+              <option value="3">3 guests</option>
+              <option value="4">4 guests</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="contact-method">Preferred contact</label>
+            <select id="contact-method" name="contactMethod">
+              <option value="email">Email</option>
+              <option value="phone">Phone call</option>
+              <option value="text">Text message</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="contact-time">Best time to reach you</label>
+            <select id="contact-time" name="contactTime">
+              <option value="anytime">Any time</option>
+              <option value="morning">Morning</option>
+              <option value="afternoon">Afternoon</option>
+              <option value="evening">Evening</option>
+            </select>
+          </div>
+          <div class="field full">
+            <label for="notes">Special requests</label>
+            <textarea id="notes" name="notes" placeholder="Celebrations, dietary needs, accessibility, suite preferences…"></textarea>
+          </div>
+          <div class="field full">
+            <label class="check"><input id="newsletter" name="newsletter" type="checkbox"> Send me voyage news and exclusive offers.</label>
+          </div>
+          <div class="form-actions">
+            <p class="form-note">A voyage specialist will reply within one business day.</p>
+            <button type="submit" class="btn">Request Reservation</button>
+          </div>
+        </form>
+
+        <div id="booking-success" class="form-success" hidden>
+          <p class="kicker-gold">Request received</p>
+          <h3>Thank you, <span data-field="firstName"></span>.</h3>
+          <p>Your request for <strong data-field="voyage"></strong> for <span data-field="guests"></span> is in. A voyage specialist will reach out to <span data-field="email"></span> within one business day.</p>
+          <a href="./" class="btn">Back to Home</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="./" class="brand">
+          <svg class="brand-mark" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 14 L32 54 L56 14"/><path d="M20 14 L32 36 L44 14"/></svg>
+          <span class="brand-text"><span class="brand-name">ATLAS</span><span class="brand-sub">OCEAN VOYAGES</span></span>
+        </a>
+        <p class="footer-blurb">Atlas Ocean Voyages redefines luxe-adventure cruising — small ships, all-inclusive elegance, and the world's most extraordinary corners.</p>
+      </div>
+      <div>
+        <h4>Voyages</h4>
+        <ul>
+          <li><a href="voyages/bergen-to-london-jun-2026">Bergen → London</a></li>
+          <li><a href="voyages/rome-to-barcelona-jul-2026">Rome → Barcelona</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>About</h4>
+        <ul>
+          <li><a href="why-atlas">Why Atlas</a></li>
+          <li><a href="book">Book a Voyage</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2026 Atlas Ocean Voyages. All rights reserved.</p>
+        <nav aria-label="Legal"><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Accessibility</a></nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/site.js" defer></script>
+  <!-- BrainCX chat widget (co-browse) -->
+  <script type="text/javascript">
+  var BraincxChat_API=BraincxChat_API||{}, BraincxChat_LoadStart=new Date();
+  (function(){
+  var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+  s1.async=true;
+  s1.src='https://app.braincxai.com/chat-widget.js?agent=748d4369-3442-40a1-a777-473fa71c5617&cobrowse=1';
+  s1.charset='UTF-8';
+  s0.parentNode.insertBefore(s1,s0);
+  })();
+  </script>
+</body>
+</html>
