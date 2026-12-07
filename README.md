@@ -34,7 +34,7 @@ Every page has a search box in the header (`role="search"`, field name `q`). The
 
 ## Chat widget
 
-The BrainCX Widget snippet (`braincx-widget.js`, co-browse on) sits just before `</body>` on every page. To change the agent, update the `agent=` value in each page's snippet. Co-browse and Persist chat are turned on in the widget's customizer, not here.
+The BrainCX co-browse snippet sits just before `</body>` on every page. To change the agent, update the `agent=` value in each page's snippet.
 
 ## Run locally
 
